@@ -1,4 +1,4 @@
-Welcome to the Ragios wiki!
+
 
 
 [Ragios Users Guide](https://github.com/obi-a/Ragios/blob/master/README.rdoc)
