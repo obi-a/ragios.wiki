@@ -13,15 +13,15 @@ Ragios v0.5.0 requires Ruby 1.9.2 or higher.
 [[Installation]]
 
 Ragios:
- Usage 
+  Usage 
 
- Notifications
+  Notifications
 
- Status Reports
+  Status Reports
 
- Adding Failure Recovery Code to Monitors
+  Adding Failure Recovery Code to Monitors
 
-Ragios Plugin System
+  Ragios Plugin System
 
 [Ragios Users Guide](https://github.com/obi-a/Ragios/blob/master/README.rdoc)
 
