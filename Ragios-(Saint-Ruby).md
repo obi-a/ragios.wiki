@@ -10,7 +10,7 @@ Ragios could be used to monitor any type of system including servers, workstatio
 Requirements
 Ragios v0.5.0 requires Ruby 1.9.2 or higher.
 
-[[Installation]]
+Installation
 
 Ragios:
   Usage 
