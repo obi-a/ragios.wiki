@@ -68,4 +68,7 @@ The `Failures` Tab lists all failures for the monitor for the current day, and c
 ####Errors
 Errors and exceptions from a monitor are displayed under the `Errors` tab.
 
+### Managing, Viewing and Deleting Events
+Managing, viewing and deleting individual events will be  added soon.
 
+This dashboard is still a work in progress and will be updated continuously.
