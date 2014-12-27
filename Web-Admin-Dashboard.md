@@ -66,6 +66,6 @@ The `Failures` Tab lists all failures for the monitor for the current day, and c
 ![](http://www.whisperservers.com/ragios/wp-content/uploads/2014/08/failure-monitor.png)
 
 ####Errors
-Errors and exceptions from a monitor are available on the `Errors` tab.
+Errors and exceptions from a monitor are displayed under the `Errors` tab.
 
 
