@@ -65,7 +65,7 @@ The `Notifications` Tab lists all notifications for the monitor for the current 
 The `Failures` Tab lists all failures for the monitor for the current day, and can be adjusted to display for any datetime.
 ![](http://www.whisperservers.com/ragios/wp-content/uploads/2014/08/failure-monitor.png)
 
- ####Errors
+####Errors
 Errors and exceptions from a monitor are available on the `Errors` tab.
 
 
