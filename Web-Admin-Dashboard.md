@@ -48,5 +48,24 @@ To update the monitor after editing it click on the `Save Monitor` button. This 
 The `All Events` tab lists all the monitor's [events](http://www.whisperservers.com/ragios/events/). For monitor we just created, it has the `monitor.create` and `monitor.start` events, and the `monitor.test` event for the first test and another for the subsequent test.
 ![](http://www.whisperservers.com/ragios/wp-content/uploads/2014/08/all-events.png)
 
-The `All Events` tab list events that happened on the current day, if you want to load events from previous days or over any time period, you can adjust the `Start Date` - `End Date` datetime picker and click on `Refresh data`.
+The `All Events` tab lists events that happened on the current day, if you want to load events from previous days or over any time period, you can adjust the `Start Date` - `End Date` datetime picker and click on `Refresh data`.
 ![](http://www.whisperservers.com/ragios/wp-content/uploads/2014/08/datetime-picker.png)
+
+###Failures and Notifications
+When a test fails the `monitor.test` event of the failed test and the `monitor.notification` event of the failure notification is recorded.
+![](http://www.whisperservers.com/ragios/wp-content/uploads/2014/08/failed-monitor-event.png)
+
+####Notifications
+The notification event will also be displayed under the `Notifications` tab. 
+![](http://www.whisperservers.com/ragios/wp-content/uploads/2014/08/notifications-failure-only.png)
+
+The `Notifications` Tab lists all notifications for the monitor for the current day, you can adjust the `Start Date` - `End Date` datetime picker to view notifications for previous dates or within any datetime range.
+
+####Failures
+The `Failures` Tab lists all failures for the monitor for the current day, and can be adjusted to display for any datetime.
+![](http://www.whisperservers.com/ragios/wp-content/uploads/2014/08/failure-monitor.png)
+
+ ####Errors
+Errors and exceptions from a monitor are available on the `Errors` tab.
+
+
