@@ -69,6 +69,7 @@ The `Failures` Tab lists all failures for the monitor for the current day, and c
 Errors and exceptions from a monitor are displayed under the `Errors` tab.
 
 ### Managing, Viewing and Deleting Events
-Managing, viewing and deleting individual events will be  added soon.
+To view or delete an event click on the event id. This will open a modal for viewing and deleting events.
+![](http://www.whisperservers.com/ragios/wp-content/uploads/2014/12/view-event.png)
 
 This dashboard is still a work in progress and will be updated continuously.
