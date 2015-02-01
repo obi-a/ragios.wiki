@@ -1,4 +1,4 @@
-Download Ragios with Git
+Download Ragios with Git, if you haven't already
 ```
 git clone https://github.com/obi-a/ragios.git
 ```
