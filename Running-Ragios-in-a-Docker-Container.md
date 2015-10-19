@@ -18,4 +18,4 @@ Launch a Ragios container from the Ragios image linked to the CouchDB container
 docker run -t -i --name ragios --link couchdb:couchdb -p 5041:5041 ragios
 ```
 
-Ragios is now available on http://localhost:5041, you can open it on a browser or use pry with ragios-client rubygem to starting adding and managing monitors.
+Ragios is now available on [http://localhost:5041](http://localhost:5041), you can open it on a browser or use pry with ragios-client rubygem to starting adding and managing monitors.
