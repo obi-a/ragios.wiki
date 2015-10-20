@@ -3,7 +3,7 @@ Download Ragios with Git, if you haven't already
 git clone https://github.com/obi-a/ragios.git
 ```
 
-Launch a container from the CouchDB docker image
+Launch a CouchDB container
 ```
 docker run -d --name couchdb -p 5984 klaemo/couchdb
 ```
