@@ -15,7 +15,7 @@ touch log/stderr.log
 ```
 We run Ragios in Production mode by starting it as we would normally do:
 ```bash
->./ragios s start
+./ragios s start
 # Puma starting in single mode...
 # * Version 2.10.2 (ruby 2.1.2-p95), codename: Robots on Comets
 # * Min threads: 0, max threads: 16
