@@ -13,7 +13,7 @@ Puma doesn't create log files so we have create it from Ragios root directory:
 touch log/stdout.log
 touch log/stderr.log
 ```
-We run Ragios in Production mode by starting it as we would normally do:
+We can then run Ragios in Production mode by starting it as we would normally do:
 ```bash
 ./ragios s start
 # Puma starting in single mode...
