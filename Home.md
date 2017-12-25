@@ -1,5 +1,5 @@
-[Running Ragios in a Docker Container](https://github.com/obi-a/ragios/wiki/Running-Ragios-in-a-Docker-Container)
+[Ragios Documentation](http://www.whisperservers.com/ragios)
 
-[Using Ragios with the Ruby Client](http://www.whisperservers.com/ragios/ragios-saint-ruby/using-ragios/)
+[Using Ragios](http://www.whisperservers.com/ragios/ragios-saint-ruby/using-ragios/)
 
 [Ragios Web Admin Dashboard](https://github.com/obi-a/ragios/wiki/Web-Admin-Dashboard)
