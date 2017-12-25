@@ -1,4 +1,4 @@
-[Ragios Documentation](http://www.whisperservers.com/ragios)
+[Ragios Documentation](http://www.whisperservers.com/ragios/ragios-saint-ruby/)
 
 [Using Ragios](http://www.whisperservers.com/ragios/ragios-saint-ruby/using-ragios/)
 
