@@ -26,6 +26,17 @@ kubectl apply -f kubernetes-manifests/
 kubectl apply -k ./kubernetes-manifests/base
 kubectl apply -k ./kubernetes-manifests/overlays
 ```
-The above command will install Ragios and all its services on the Cluster. We are using [Kustomize](https://kustomize.io/) so you can make configuration adjustments by adding overlays.
+The above command will install Ragios and all its services on the Cluster. We are using [Kustomize](https://kustomize.io/) so you can make configuration adjustments by adding additional overlays.
 
+* Ensure that the pods are running 
+```kubectl get pods -n ragios
 
+NAME                              READY   STATUS      RESTARTS   AGE
+couchdb-0                         1/1     Running     0          5m
+database-setup-ppw5j              0/1     Completed   0          5m
+events-8fbf9c5c8-c66xm            1/1     Running     2          5m
+notifications-c846b7889-s757z     1/1     Running     0          5m
+recurring-jobs-79959878d4-rw88w   1/1     Running     2          5m
+web-67cf9d8854-chmcm              1/1     Running     0          5m
+workers-9b845d8ff-t99mf           1/1     Running     0          5m
+```
