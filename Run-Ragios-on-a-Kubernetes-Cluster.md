@@ -19,27 +19,41 @@ git clone git@github.com:obi-a/ragios.git
 ```
 cd ragios
 ```
-* Apply Ragios on the kubernetes cluster
+* Create a Ragios namespace on the Cluster
 ```
 kubectl apply -f kubernetes-manifests/ragios-namespace.yaml
+``` 
+* Add a Ragios Web Dashboard username and password as a Kubernetes secret, update the command below with your username and password
+```
+kubectl create secret generic ragios-secret \
+--from-literal=username='<INSERT USERNAME>' \
+--from-literal=password='<INSERT PASSWORD>' \
+--namespace='ragios'
+```
+Note the username and password you used here because you will use it later to login into the Ragios Web Dashboard later.
+* Add a CouchDB username and password as a kubernetes secretm update the command below with a username and password
+```
+kubectl create secret generic couchdb-secret \
+--from-literal=username='<INSERT USERNAME>' \
+--from-literal=password='<INSERT USERNAME>' \
+--namespace='ragios'
+```
+* Apply Ragios on the kubernetes cluster
+```
 kubectl apply -f kubernetes-manifests/
 kubectl apply -k ./kubernetes-manifests/base
 kubectl apply -k ./kubernetes-manifests/overlays
 ```
 The above command will install Ragios and all its services on the Cluster. We are using [Kustomize](https://kustomize.io/) so you can make configuration adjustments by adding additional overlays.
 
-* Ensure that the pods are running 
+* Pull the Ragios web service
 ```
-kubectl get pods -n ragios
+kubectl get svc web -n ragios
 ```
-the result should look like this below:
+The result should look like this below:
 ```
-NAME                              READY   STATUS      RESTARTS   AGE
-couchdb-0                         1/1     Running     0          5m
-database-setup-ppw5j              0/1     Completed   0          5m
-events-8fbf9c5c8-c66xm            1/1     Running     2          5m
-notifications-c846b7889-s757z     1/1     Running     0          5m
-recurring-jobs-79959878d4-rw88w   1/1     Running     2          5m
-web-67cf9d8854-chmcm              1/1     Running     0          5m
-workers-9b845d8ff-t99mf           1/1     Running     0          5m
+NAME   TYPE           CLUSTER-IP      EXTERNAL-IP    PORT(S)        AGE
+web    LoadBalancer   10.245.122.21   46.101.64.86   80:31599/TCP   25h
 ```
+Copy the EXTERNAL-IP address and paste it on your web browser, it will load the [Ragios Web Dashboard](https://github.com/obi-a/ragios/wiki/Web-Admin-Dashboard) running on the cluster. 
+* Use the username and password you previously added as a Kubernetes secret to login into Ragios Web Dashboard and now you are all set. See [documentation](https://github.com/obi-a/ragios/wiki/Web-Admin-Dashboard) for using the Ragios Web Dasboard.
