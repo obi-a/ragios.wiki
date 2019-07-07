@@ -19,4 +19,13 @@ git clone git@github.com:obi-a/ragios.git
 ```
 cd ragios
 ```
-* 
+* Apply Ragios on the kubernetes cluster
+```
+kubectl apply -f kubernetes-manifests/ragios-namespace.yaml
+kubectl apply -f kubernetes-manifests/
+kubectl apply -k ./kubernetes-manifests/base
+kubectl apply -k ./kubernetes-manifests/overlays
+```
+The above command will install Ragios and all its services on the Cluster. We are using [Kustomize](https://kustomize.io/) so you can make configuration adjustments by adding overlays.
+
+
