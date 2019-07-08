@@ -46,14 +46,30 @@ kubectl apply -k ./kubernetes-manifests/overlays
 ```
 The above command will install Ragios and all its services on the Cluster. We are using [Kustomize](https://kustomize.io/) so you can make configuration adjustments to Ragios by adding additional overlays.
 
+* Check and wait for the pods to start running
+``` 
+kubectl get pods -n ragios
+```
+When it is running the results of the above command should look like this below:
+```
+NAME                              READY   STATUS      RESTARTS   AGE
+couchdb-0                         1/1     Running     0          82s
+database-setup-lwtw6              0/1     Completed   0          82s
+events-8fbf9c5c8-bb2ws            1/1     Running     0          85s
+notifications-c846b7889-hlclv     1/1     Running     0          85s
+recurring-jobs-79959878d4-wqg7q   1/1     Running     0          84s
+web-67cf9d8854-h6sgs              1/1     Running     0          69s
+workers-9b845d8ff-97tnh           1/1     Running     1          68s 
+```
+
 * Pull the Ragios web service
 ```
 kubectl get svc web -n ragios
 ```
 The result should look like this below:
 ```
-NAME   TYPE           CLUSTER-IP      EXTERNAL-IP    PORT(S)        AGE
-web    LoadBalancer   10.245.122.21   46.101.64.86   80:31599/TCP   25h
+NAME   TYPE           CLUSTER-IP       EXTERNAL-IP     PORT(S)        AGE
+web    LoadBalancer   10.245.164.208   139.59.196.50   80:31290/TCP   4m57s
 ```
 From the result, copy the EXTERNAL-IP address and paste it on your web browser, it will load the [Ragios Web Dashboard](https://github.com/obi-a/ragios/wiki/Web-Admin-Dashboard) running on the cluster. 
 * Use the username and password you previously added as a Kubernetes secret to login into Ragios Web Dashboard and now you are all set. See [documentation](https://github.com/obi-a/ragios/wiki/Web-Admin-Dashboard) for using the Ragios Web Dashboard.
