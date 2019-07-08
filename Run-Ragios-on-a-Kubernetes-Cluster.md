@@ -55,6 +55,6 @@ The result should look like this below:
 NAME   TYPE           CLUSTER-IP      EXTERNAL-IP    PORT(S)        AGE
 web    LoadBalancer   10.245.122.21   46.101.64.86   80:31599/TCP   25h
 ```
-Copy the EXTERNAL-IP address and paste it on your web browser, it will load the [Ragios Web Dashboard](https://github.com/obi-a/ragios/wiki/Web-Admin-Dashboard) running on the cluster. 
+From the result, copy the EXTERNAL-IP address and paste it on your web browser, it will load the [Ragios Web Dashboard](https://github.com/obi-a/ragios/wiki/Web-Admin-Dashboard) running on the cluster. 
 * Use the username and password you previously added as a Kubernetes secret to login into Ragios Web Dashboard and now you are all set. See [documentation](https://github.com/obi-a/ragios/wiki/Web-Admin-Dashboard) for using the Ragios Web Dashboard.
 
