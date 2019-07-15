@@ -23,7 +23,7 @@ cd ragios
 ```
 kubectl apply -f kubernetes-manifests/ragios-namespace.yaml
 ``` 
-* Add a Ragios Web Dashboard username and password as a Kubernetes secret, insert your username and password in the command below and run it
+* Add a Ragios Web Dashboard username and password as a Kubernetes secret, insert your username and password in the command below and run it to create the secret
 ```
 kubectl create secret generic ragios-secret \
 --from-literal=username='<INSERT USERNAME>' \
