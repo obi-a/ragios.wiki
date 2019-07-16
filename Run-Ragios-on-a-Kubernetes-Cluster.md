@@ -6,11 +6,7 @@
 This will work with any Kubernetes Cluster, but I recommend the DigitalOcean's Kubernetes Service [https://www.digitalocean.com/products/kubernetes/](https://www.digitalocean.com/products/kubernetes/), because it is cheap, easy to use and great for side-projects. 
 
 # Steps
-* Create a Kubernetes cluster (If you are using DigitalOcean, simply create a kubernetes cluster and download the config file for the cluster)
-* Skip this if you are already familiar with Kubernetes. Set the KUBECONFIG environment variable to point to the cluster config file you downloaded.
-```
-export KUBECONFIG=/dir/of/the/config/file.yaml
-```
+## Download Ragios
 * Clone the Ragios Repo 
 ```
 git clone git@github.com:obi-a/ragios.git
@@ -19,10 +15,17 @@ git clone git@github.com:obi-a/ragios.git
 ```
 cd ragios
 ```
+## Create Cluster and Namespace
+* Create a Kubernetes cluster (If you are using DigitalOcean, simply create a kubernetes cluster and download the config file for the cluster)
+* Skip this if you are already familiar with Kubernetes. Set the KUBECONFIG environment variable to point to the cluster config file you downloaded.
+```
+export KUBECONFIG=/dir/of/the/config/file.yaml
+```
 * Create a Ragios namespace on the Cluster
 ```
 kubectl apply -f kubernetes-manifests/ragios-namespace.yaml
 ``` 
+## Add Ragios and CouchDB Credentials
 * Add a Ragios Web Dashboard username and password as a Kubernetes secret, insert your username and password in the command below and run it to create the secret
 ```
 kubectl create secret generic ragios-secret \
@@ -38,13 +41,13 @@ kubectl create secret generic couchdb-secret \
 --from-literal=password='<INSERT USERNAME>' \
 --namespace='ragios'
 ```
-* Apply Ragios on the kubernetes cluster
+## Apply Ragios on the kubernetes cluster
 ```
 kubectl apply -f kubernetes-manifests/
 kubectl apply -k ./kubernetes-manifests/base
 kubectl apply -k ./kubernetes-manifests/overlays
 ```
-The above command will install Ragios and all its services on the Cluster. We are using [Kustomize](https://kustomize.io/) so you can make configuration adjustments to Ragios by adding additional overlays.
+The above commands will install Ragios and all its services on the Cluster. We are using [Kustomize](https://kustomize.io/) so you can make configuration adjustments to Ragios by adding additional overlays.
 
 * Check and wait for the pods to start running
 ``` 
