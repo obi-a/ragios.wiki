@@ -15,7 +15,7 @@ git clone git@github.com:obi-a/ragios.git
 ```
 cd ragios
 ```
-## Create Cluster and Namespace
+## Create the Cluster and Namespace
 * Create a Kubernetes cluster (If you are using DigitalOcean, simply create a kubernetes cluster and download the config file for the cluster)
 * Skip this if you are already familiar with Kubernetes. Set the KUBECONFIG environment variable to point to the cluster config file you downloaded.
 ```
@@ -41,7 +41,7 @@ kubectl create secret generic couchdb-secret \
 --from-literal=password='<INSERT USERNAME>' \
 --namespace='ragios'
 ```
-## Apply Ragios on the kubernetes cluster
+## Apply Ragios on the Kubernetes cluster
 ```
 kubectl apply -f kubernetes-manifests/
 kubectl apply -k ./kubernetes-manifests/base
